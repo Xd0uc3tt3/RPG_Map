@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RPG_Map", "RPG_Map.csproj", "{5B6CBDA5-0723-4B30-BD90-ED22DB98553D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5B6CBDA5-0723-4B30-BD90-ED22DB98553D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5B6CBDA5-0723-4B30-BD90-ED22DB98553D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5B6CBDA5-0723-4B30-BD90-ED22DB98553D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5B6CBDA5-0723-4B30-BD90-ED22DB98553D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CD9C06B2-C6C3-4C52-BE24-962B6A148F19}
+	EndGlobalSection
+EndGlobal

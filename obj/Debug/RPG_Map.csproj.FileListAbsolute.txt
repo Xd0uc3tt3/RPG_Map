@@ -1,0 +1,7 @@
+C:\Users\Xander\source\repos\RPG_Map\bin\Debug\RPG_Map.exe.config
+C:\Users\Xander\source\repos\RPG_Map\bin\Debug\RPG_Map.exe
+C:\Users\Xander\source\repos\RPG_Map\bin\Debug\RPG_Map.pdb
+C:\Users\Xander\source\repos\RPG_Map\obj\Debug\RPG_Map.csproj.AssemblyReference.cache
+C:\Users\Xander\source\repos\RPG_Map\obj\Debug\RPG_Map.csproj.CoreCompileInputs.cache
+C:\Users\Xander\source\repos\RPG_Map\obj\Debug\RPG_Map.exe
+C:\Users\Xander\source\repos\RPG_Map\obj\Debug\RPG_Map.pdb
